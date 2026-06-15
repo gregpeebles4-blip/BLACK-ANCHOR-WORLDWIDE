@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact the Shop — BLACK ANCHOR WORLDWIDE</title>
+  <meta name="description" content="Contact the Black Anchor Collective shop in Hesperia, CA." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="/" class="brand-link">BLACK ANCHOR WORLDWIDE</a>
+        <span class="brand-subtitle">by Nikko Hurtado</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <div class="nav-group">
+          <button class="nav-group-label" type="button">High Desert Shop</button>
+          <div class="subnav">
+            <a href="/collectiveartists">Meet the Artists</a>
+            <a href="/contact-collectiveshop">Contact the Shop</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <button class="nav-group-label" type="button">Hollywood Gallery</button>
+          <div class="subnav">
+            <a href="/hollywoodshop">Meet the Artists</a>
+            <a href="/contact-lashop">Contact the Shop</a>
+          </div>
+        </div>
+        <a href="http://www.nikkohurtado.com" target="_blank" rel="noreferrer">Nikko Hurtado</a>
+        <a href="/academy">The Academy</a>
+        <a href="https://nikkohurtado.com/collections/apparel" target="_blank" rel="noreferrer">BUY MERCH</a>
+        <a href="/connect">Connect with Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container contact-page">
+    <section class="page-hero">
+      <h1>CONTACT THE SHOP</h1>
+      <p>Black Anchor Collective is located at 13567 1/2 Main Street, Hesperia, CA 92345.</p>
+      <p>Call the shop at <strong>760-244-1800</strong> or send a message through the website below.</p>
+    </section>
+
+    <section class="contact-copy">
+      <p>For booking inquiries, please visit our artist pages, check availability through their Instagram, and then reach out using the contact form or phone number above.</p>
+    </section>
+
+    <section class="booking-panel">
+      <h2>Book an Appointment Deposit</h2>
+      <p>Reserve your appointment with a secure PayPal deposit. After payment, send your booking request by phone or Instagram with your preferred date, artist, and design details.</p>
+      <form id="booking-details-form" class="booking-form" novalidate>
+        <div class="form-group">
+          <label for="booker-name">Name</label>
+          <input id="booker-name" name="booker-name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="booker-email">Email</label>
+          <input id="booker-email" name="booker-email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="booker-phone">Phone</label>
+          <input id="booker-phone" name="booker-phone" type="tel" placeholder="(123) 456-7890" required>
+        </div>
+        <div class="form-group">
+          <label for="preferred-artist">Preferred Artist</label>
+          <input id="preferred-artist" name="preferred-artist" type="text" placeholder="Artist name" required>
+        </div>
+        <div class="form-group">
+          <label for="preferred-date">Preferred Date</label>
+          <input id="preferred-date" name="preferred-date" type="date" required>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Describe your idea or any questions"></textarea>
+        </div>
+        <div class="booking-actions">
+          <button type="submit" class="button-large">Save Booking Details</button>
+          <button type="reset" class="button-secondary">Clear</button>
+        </div>
+      </form>
+      <div id="booking-confirmation-message" class="booking-feedback" aria-live="polite"></div>
+      <div id="booking-summary" class="booking-summary"></div>
+      <div class="booking-grid">
+        <div class="booking-details">
+          <strong>Appointment deposit</strong>
+          <p>200.00 USDT</p>
+        </div>
+        <div id="paypal-button-container" class="paypal-buttons" data-amount="200.00" data-currency="USDT"></div>
+      </div>
+      <p class="booking-note">Edit <code>/scripts/paypal-config.js</code> to set your PayPal client ID and currency.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 BLACK ANCHOR WORLDWIDE</p>
+      <p>Hesperia, CA | Los Angeles, CA</p>
+    </div>
+  </footer>
+  <script src="/scripts/paypal-config.js"></script>
+  <script src="/scripts/nav-active.js"></script>
+  <script src="/scripts/nav-access.js"></script>
+  <script src="/scripts/reveal.js"></script>
+  <script src="/scripts/paypal-booking.js"></script>
+  <script src="/scripts/booking-form.js"></script>
+</body>
+</html>
